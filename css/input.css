@@ -1,1 +1,18 @@
 @import "tailwindcss";
+
+
+@theme{
+    --font-Roboto: "Roboto", "sans-serif";
+    --font-Playfair: "Playfair", "serif";
+    --font-yellowtail: "Yellowtail", "cursive";
+
+
+    --color-Dark-blue: #0f1729 ;
+    --color-Blue-shade:  #f5f5f5b3;
+    --color-light-blue: #3b82f6;
+}
+
+
+    .a-hover{
+        @apply hover:bg-light-blue hover:text-white hover:px-2 hover:py-1 hover:rounded-lg
+    }
