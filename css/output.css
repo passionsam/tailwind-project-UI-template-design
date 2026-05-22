@@ -385,6 +385,12 @@
       background-color: color-mix(in oklab, var(--color-light-blue) 50%, transparent);
     }
   }
+  .bg-light-blue\/60 {
+    background-color: color-mix(in srgb, #3b82f6 60%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      background-color: color-mix(in oklab, var(--color-light-blue) 60%, transparent);
+    }
+  }
   .bg-purple {
     background-color: var(--color-purple);
   }
